@@ -26,7 +26,7 @@ One section per decision, numbered in order.
 - Decided by: owner
 - Decision: Funding links go to GitHub Sponsors and, for one-off tips, Ko-fi. Each link goes live only once its account exists and can receive payouts.
 - Why: The owner wants people to be able to support their work. Buy Me a Coffee was the first idea for tips, but its payout country list does not include South Africa. Ko-fi can pay out through PayPal.
-- Affects: `.github/FUNDING.yml`, `README.md`
+- Affects: `README.md`, `etiennedelange/.github`
 
 ## D-003: A public .github repository holds the default funding file
 
