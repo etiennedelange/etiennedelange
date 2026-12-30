@@ -18,3 +18,12 @@ One section per decision, numbered in order.
 - Decision: Project documentation lives in `docs/` as an OKF v0.3 bundle. [index.md](index.md) is the entry point. Every other page has `type`, `title` and `description` frontmatter and an entry in the index.
 - Why: The owner wants a standard documentation format that agents can read.
 - Affects: `docs/`
+
+## D-002: GitHub Sponsors is the first funding link
+
+- Date: 2026-12-30
+- Status: proposed
+- Decided by: agent, awaiting the owner
+- Decision: `.github/FUNDING.yml` and the README link to GitHub Sponsors. A second link for one-off tips is added only once that account exists and can receive payouts. Merge only after the GitHub Sponsors profile is live.
+- Why: The owner wants people to be able to support their work. A link to an account that does not exist yet is broken, and someone else could register the name.
+- Affects: `.github/FUNDING.yml`, `README.md`

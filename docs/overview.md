@@ -8,7 +8,9 @@ generated: { by: "claude-code/2.1.358", at: "2026-12-30T07:27:43Z" }
 
 # Overview
 
-[README.md](../README.md) is the GitHub profile page: a linked hero image and two links. There is no build step.
+[README.md](../README.md) is the GitHub profile page: a linked hero image and three links. There is no build step.
+
+[.github/FUNDING.yml](../.github/FUNDING.yml) sets the links behind this repository's Sponsor button. The button also needs **Settings > General > Features > Sponsorships** turned on.
 
 [assets/hero.svg](../assets/hero.svg) is a self-contained, hand-editable SVG:
 
