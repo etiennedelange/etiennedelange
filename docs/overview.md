@@ -8,7 +8,9 @@ generated: { by: "claude-code/2.1.358", at: "2026-12-30T07:27:43Z" }
 
 # Overview
 
-[README.md](../README.md) is the GitHub profile page: a linked hero image and two links. There is no build step.
+[README.md](../README.md) is the GitHub profile page: a linked hero image and three links. There is no build step.
+
+The links behind the Sponsor button are not set here. They are in `.github/FUNDING.yml` in the public [etiennedelange/.github](https://github.com/etiennedelange/.github) repository, which covers every repository without its own funding file.
 
 [assets/hero.svg](../assets/hero.svg) is a self-contained, hand-editable SVG:
 
